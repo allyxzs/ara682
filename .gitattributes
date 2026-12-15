@@ -1,0 +1,4 @@
+*.py linguist-language=Python
+bin/ara682 linguist-language=Python
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
