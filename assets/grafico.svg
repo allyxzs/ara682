@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<rect width="960" height="560" fill="#243b2e"/>
+<rect x="300" y="60" width="360" height="440" rx="36" fill="#f2b705" stroke="#1c1c1c" stroke-width="4"/>
+<rect x="340" y="100" width="280" height="110" rx="10" fill="#20261f"/>
+<text x="480" y="168" font-family="monospace" font-size="56" fill="#ffd166" text-anchor="middle">80.0%</text>
+<text x="480" y="198" font-family="monospace" font-size="16" fill="#9fe870" text-anchor="middle">aprovação da suíte</text>
+<text x="480" y="262" font-family="Georgia,serif" font-size="24" fill="#1c1c1c" text-anchor="middle">ARA 682 · Testador</text>
+<text x="480" y="292" font-family="Georgia,serif" font-size="16" fill="#3a3a3a" text-anchor="middle">4/5 casos · 4 endpoints</text>
+<circle cx="480" cy="372" r="52" fill="#2b2b2b"/>
+<circle cx="480" cy="372" r="40" fill="#f7efdb"/>
+<path d="M480 372 L512 342" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/>
+<circle cx="400" cy="462" r="14" fill="#c0392b"/><circle cx="480" cy="462" r="14" fill="#2b2b2b"/><circle cx="560" cy="462" r="14" fill="#2b2b2b"/>
+<circle cx="86" cy="110" r="10" fill="#57cc5e"/><text x="108" y="116" font-family="monospace" font-size="16" fill="#e8f2e4">criar cobrança aprovada</text>
+<circle cx="86" cy="152" r="10" fill="#57cc5e"/><text x="108" y="158" font-family="monospace" font-size="16" fill="#e8f2e4">consultar cobrança</text>
+<circle cx="86" cy="194" r="10" fill="#e74c3c"/><text x="108" y="200" font-family="monospace" font-size="16" fill="#e8f2e4">reembolso devolve valor como texto</text>
+<circle cx="86" cy="236" r="10" fill="#57cc5e"/><text x="108" y="242" font-family="monospace" font-size="16" fill="#e8f2e4">cobrança inexistente dá 404</text>
+<circle cx="86" cy="278" r="10" fill="#57cc5e"/><text x="108" y="284" font-family="monospace" font-size="16" fill="#e8f2e4">webhook de confirmação</text>
+</svg>
